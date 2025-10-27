@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<seguridad_social>
+    <afiliado>
+        <nombre>Ana García</nombre>
+        <dni>12345678A</dni>
+        <cotizacion>1200</cotizacion>
+    </afiliado>
+    <afiliado>
+        <nombre>Luis Pérez</nombre>
+        <dni>87654321B</dni>
+        <cotizacion>1500</cotizacion>
+    </afiliado>
+</seguridad_social>
